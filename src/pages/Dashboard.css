@@ -1,0 +1,41 @@
+.assignment-container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.assignment-container h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.assignment-container p {
+  margin: 10px 0;
+  color: #333;
+}
+
+.assignment-container small {
+  display: block;
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.join-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background: #1a73e8;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.join-btn:hover {
+  background: #0d47a1;
+}
